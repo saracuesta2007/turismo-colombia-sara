@@ -89,7 +89,7 @@ def cargar_datos():
 
 st.title("🇨🇴 Turismo en Colombia")
 st.subheader("Registro Nacional de Turismo — análisis de prestadores turísticos")
-st.markdown("**Elaborado por:** Sara Johana Cuesta  \n**Asignatura:** Materiales de construcción")
+st.markdown("**Elaborado por:** Sara Johana Cuesta  \n**Asignatura:** Programación Civil")
 
 st.write(
     "Esta aplicación consulta el Registro Nacional de Turismo (RNT), una base de datos "
@@ -169,4 +169,4 @@ st.caption(
     "oficial al momento de consultar la aplicación. La información puede cambiar cuando "
     "el Ministerio actualiza el conjunto de datos."
 )
-st.caption("Proyecto académico | Sara Johana Cuesta | Materiales de construcción")
+st.caption("Proyecto académico | Sara Johana Cuesta | Programación Civil")

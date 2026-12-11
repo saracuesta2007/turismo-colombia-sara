@@ -24,4 +24,4 @@ La aplicación consulta la API pública del conjunto de datos, por lo que no nec
 Sube `app.py`` y `requirements.txt` a un repositorio de GitHub. Para publicar en Streamlit Community Cloud, conecta tu cuenta de GitHub, selecciona el repositorio y el archivo `app.py`.
 
 **Autora:** Sara Johana Cuesta  
-**Asignatura:** Materiales de construcción
+**Asignatura:** Programación Civil
